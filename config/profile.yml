@@ -1,0 +1,70 @@
+# Career-Ops Profile Configuration
+# 何威的个人配置 — 用户层文件，不会被系统自动更新
+
+candidate:
+  full_name: "何威"
+  email: "sdf63fg@yeah.net"
+  phone: "15102758397"
+  wechat: ""
+  location: "武汉市，湖北省，中国"
+  linkedin: ""
+  portfolio_url: ""
+  github: ""
+  twitter: ""
+  photo: ""
+  photo_style: rounded
+
+target_roles:
+  primary:
+    - "机器视觉工程师"
+    - "视觉算法工程师"
+  archetypes:
+    - name: "机器视觉工程师 (Machine Vision Engineer)"
+      level: "工程师/高级工程师"
+      fit: "primary"
+    - name: "工业自动化/视觉软件工程师"
+      level: "工程师"
+      fit: "secondary"
+    - name: "品质工程师 (Quality Engineer)"
+      level: "工程师"
+      fit: "secondary"
+
+narrative:
+  headline: "14年汽车行业品质工程师，独立开发并部署产线级机器视觉检测系统"
+  exit_story: "在武汉今仙电机任品质工程师期间，从零独立开发并部署了覆盖多条生产工位的机器视觉检测系统（工业相机采集 + PLC联机 + 多后端推理 + 产线界面）——从相机选型、模型训练到现场落地全程独立完成，这是我最想突出的经历。现在希望专职从事机器视觉/工业视觉软件开发。"
+  superpowers:
+    - "产线级机器视觉系统全栈开发（相机采集-PLC联机-推理-界面）"
+    - "制造业品质管理与视觉算法落地结合"
+    - "多种模型的数据采集、标注、训练、量化、部署全流程（Paddle/Anomalib/Ultralytics）"
+    - "自动化工具与数据分析"
+  proof_points:
+    - name: "机器视觉品质检测系统"
+      hero_metric: "独立开发，产线级部署，覆盖部品有无/异品/方向/装配质量、润滑油涂覆区域、焊道缺陷及尺寸检测"
+    - name: "自动化文档管理系统"
+      hero_metric: "人为错误减少100%，效率提高80%"
+    - name: "生产线设备联锁防错系统"
+      hero_metric: "数据准确性提高90%，工作流程改进40%"
+
+compensation:
+  target_range: "1w-2w/月 (10,000-20,000 CNY)"
+  currency: "CNY"
+  minimum: "10,000 CNY/月"
+  location_flexibility: "仅武汉 onsite；不接受其他城市"
+
+location:
+  country: "China"
+  city: "武汉"
+  timezone: "Asia/Shanghai (UTC+8)"
+  visa_status: "中国公民，无需签证"
+  authorized_in: ["China"]
+  needs_sponsorship: false
+
+language:
+  # 中文输出（zh-CN 同时启用中文 PDF 排版规则）
+  output: zh-CN
+
+# 评估用模型档位：standard（性价比均衡）
+spend_tier: standard
+
+cv:
+  output_format: "html"

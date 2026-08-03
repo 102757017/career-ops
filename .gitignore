@@ -53,16 +53,16 @@ writing-samples/*
 !writing-samples/README.md
 
 # User config and customization (never auto-updated)
-config/profile.yml
-config/cv-facts.json
-config/benchmarks.yml
-portals.yml
-modes/_profile.md
-modes/_custom.md
-modes/_brief.md
-.update-dismissed
-.update-lock
-.manifesto-noted
+#config/profile.yml
+#config/cv-facts.json
+#config/benchmarks.yml
+#portals.yml
+#modes/_profile.md
+#modes/_custom.md
+#modes/_brief.md
+#.update-dismissed
+#.update-lock
+#.manifesto-noted
 
 # Plugin layer — opt-in toggles + user-installed plugins + integrity lock (never auto-updated)
 config/plugins.yml

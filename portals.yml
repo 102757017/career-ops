@@ -1,0 +1,137 @@
+# Portal Scanner Configuration
+# 目标岗位：机器视觉工程师 / 视觉算法工程师（武汉）
+# 关键词与搜索均针对工业视觉 / 中国市场定制。
+
+# -- Location filter --
+# 优先武汉/湖北及远程，其他地区不拦截（空 location 一律放行）
+location_filter:
+  always_allow:
+    - "武汉"
+    - "湖北"
+  allow:
+    - "武汉"
+    - "湖北"
+    - "Remote"
+    - "远程"
+    - "居家"
+  block: []
+
+# -- Title filter --
+# 至少 1 个 positive 命中 且 0 个 negative 命中（不区分大小写）
+title_filter:
+  positive:
+    # 机器视觉 / 工业视觉
+    - "机器视觉"
+    - "视觉工程师"
+    - "视觉算法"
+    - "图像算法"
+    - "图像处理"
+    - "Machine Vision"
+    - "Vision Engineer"
+    - "Vision Algorithm"
+    - "Computer Vision"
+    - "视觉"
+    - "深度学习"
+    - "Deep Learning"
+    - "算法工程师"
+    # 泛 AI/ML
+    - "AI"
+    - "ML"
+    # 自动化
+    - "自动化"
+    - "Automation"
+    # 品质（副赛道）
+    - "品质工程师"
+    - "质量工程师"
+  negative:
+    - "Junior"
+    - "Intern"
+    - "实习"
+    - "初级"
+    - "应届"
+    - "Java "
+    - ".NET"
+    - "iOS"
+    - "Android"
+    - "PHP"
+    - "Ruby"
+    - "前端"
+    - "Web前端"
+    - "运维"
+    - "销售"
+    - "主播"
+    - "客服"
+    - "嵌入式"
+    - "Firmware"
+  seniority_boost:
+    - "Senior"
+    - "高级"
+    - "资深"
+    - "Lead"
+    - "专家"
+
+# -- Search queries --
+search_queries:
+  - name: BOSS直聘 — 机器视觉 武汉
+    query: 'site:zhipin.com 机器视觉 OR 视觉工程师 OR 图像算法 武汉'
+    enabled: true
+
+  - name: BOSS直聘 — 机器视觉 湖北
+    query: 'site:zhipin.com 机器视觉 OR 视觉算法 湖北 OR 武汉'
+    enabled: true
+
+  - name: 拉勾 — 机器视觉
+    query: 'site:lagou.com 机器视觉 OR 视觉工程师 OR 图像算法'
+    enabled: true
+
+  - name: 智联招聘 — 机器视觉
+    query: 'site:zhaopin.com 机器视觉 OR 视觉算法 OR 图像算法'
+    enabled: true
+
+  - name: 前程无忧 — 机器视觉
+    query: 'site:51job.com 机器视觉 OR 视觉工程师 OR 图像算法'
+    enabled: true
+
+  - name: 猎聘 — 机器视觉
+    query: 'site:liepin.com 机器视觉 OR 视觉算法 OR 图像算法'
+    enabled: true
+
+  - name: 通用 — 武汉机器视觉招聘
+    query: '机器视觉工程师 武汉 招聘'
+    enabled: true
+
+  - name: 通用 — 工业视觉自动化
+    query: '工业视觉 OR 机器视觉 自动化 工程师 招聘 武汉 OR 湖北'
+    enabled: true
+
+  - name: 汽车行业 — 视觉检测
+    query: '"视觉检测" OR "机器视觉" 汽车零部件 工程师 招聘'
+    enabled: true
+
+  - name: 视觉算法 — 中文大厂
+    query: '视觉算法 OR 图像算法 工程师 招聘 武汉'
+    enabled: true
+
+# -- Tracked companies --
+tracked_companies:
+
+  # 腾讯 — 服务器端关键词查询，结果去重
+  - name: 腾讯 (Tencent)
+    careers_url: https://careers.tencent.com/search.html
+    keywords: ["机器视觉", "视觉算法", "图像算法", "深度学习"]
+    max_pages: 20
+    enabled: true
+
+  # 美团 — 服务器端关键词查询（无人配送等视觉方向）
+  - name: 美团 (Meituan)
+    careers_url: https://zhaopin.meituan.com/web/social
+    keywords: ["机器视觉", "视觉算法", "图像算法", "深度学习"]
+    max_pages: 30
+    enabled: true
+
+  # 阿里巴巴 — 服务器端关键词查询
+  - name: 阿里巴巴 (Alibaba)
+    careers_url: https://talent.alibaba.com/off-campus/position-list
+    keywords: ["机器视觉", "视觉算法", "图像算法", "深度学习"]
+    max_pages: 50
+    enabled: true
