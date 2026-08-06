@@ -45,7 +45,7 @@ narrative:
     - name: "WICO不良品信息采集系统"
       hero_metric: "独立开发跨平台不良品采集应用（Windows/Android）+ 质量日报监控看板（Dash/Plotly）"
     - name: "自动化文档管理系统"
-      hero_metric: "人为错误减少100%，效率提高80%"
+      hero_metric: "质量成绩书 PDF 自动识别拆分归档（OpenCV 表格检测 + PaddleOCR + 机种映射），人为错误减少100%，效率提高80%"
     - name: "生产线设备联锁防错系统"
       hero_metric: "数据准确性提高90%，工作流程改进40%"
 
