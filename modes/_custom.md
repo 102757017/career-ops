@@ -30,7 +30,9 @@
      - Cap each batch run at 20 listings unless I say otherwise.
      - If a report scores below 6, skip the cover letter. -->
 
-(none yet -- add yours above)
+- **简历／求职信 bullet 写法**：动词开头、成果导向；不要带内部部门名或业务分类标签（例如"例行品质业务（品质 1 系）""不具合处理""客先报告"）。直接写做了什么、达成什么。
+- **专业技能排序按目标岗位**：把目标岗位的核心能力放在最前；IT／编程／自动化能力作为"差异化优势"压缩到最后一到两类，不要占据主体。
+- **项目经验排序按目标岗位相关性**：核心业务项目（如新车型 QAVⅡ 开发）置顶，工具型／IT 项目后置；不要因为 IT 项目好写就放前面。
 
 ## Custom Workflows
 
